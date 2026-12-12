@@ -1,0 +1,24 @@
+machine,mode,n,predicted_gib,k,build_s,run_s,p_success,status,os,cpu,cores,ram_gib
+windows,time,2,5.960464477539063e-08,1,0.0991,0.0079,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,3,1.1920928955078125e-07,2,0.0714,0.0066,0.9375,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,4,2.384185791015625e-07,3,0.0627,0.007,0.9580078125,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,5,4.76837158203125e-07,4,0.0618,0.0073,0.99609375,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,6,9.5367431640625e-07,6,0.0615,0.0077,0.9931640625,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,7,1.9073486328125e-06,8,0.062,0.0083,0.9951171875,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,8,3.814697265625e-06,12,0.0626,0.0102,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,9,7.62939453125e-06,17,0.0648,0.0122,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,10,1.52587890625e-05,25,0.069,0.0148,0.9990234375,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,11,3.0517578125e-05,35,0.0694,0.021,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,12,6.103515625e-05,50,0.0723,0.032,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,13,0.0001220703125,71,0.0785,0.0537,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,14,0.000244140625,100,0.0871,0.1062,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,15,0.00048828125,142,0.0984,0.1318,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,16,0.0009765625,201,0.1169,0.2285,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,17,0.001953125,284,0.1432,0.5324,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,18,0.00390625,402,0.1811,1.3534,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,19,0.0078125,568,0.2619,3.3684,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,20,0.015625,804,0.343,9.7821,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,21,0.03125,1137,0.5112,30.3234,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,22,0.0625,1608,0.7221,80.2899,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,23,0.125,2274,1.0678,281.6665,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,time,24,0.25,,,,,timeout,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9

@@ -1,0 +1,31 @@
+machine,mode,n,predicted_gib,k,build_s,run_s,p_success,status,os,cpu,cores,ram_gib
+windows,memory,2,5.960464477539063e-08,1,0.0936,0.0073,1.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,3,1.1920928955078125e-07,1,0.0676,0.0067,0.7861328125,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,4,2.384185791015625e-07,1,0.0665,0.0064,0.4697265625,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,5,4.76837158203125e-07,1,0.0914,0.0074,0.265625,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,6,9.5367431640625e-07,1,0.0627,0.007,0.13671875,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,7,1.9073486328125e-06,1,0.0667,0.0074,0.0625,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,8,3.814697265625e-06,1,0.0632,0.0077,0.025390625,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,9,7.62939453125e-06,1,0.0627,0.0086,0.0126953125,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,10,1.52587890625e-05,1,0.0611,0.0091,0.0048828125,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,11,3.0517578125e-05,1,0.0642,0.0097,0.0029296875,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,12,6.103515625e-05,1,0.0659,0.01,0.001953125,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,13,0.0001220703125,1,0.0629,0.0107,0.0029296875,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,14,0.000244140625,1,0.0627,0.0113,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,15,0.00048828125,1,0.0623,0.0105,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,16,0.0009765625,1,0.0628,0.0114,0.0009765625,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,17,0.001953125,1,0.0631,0.0125,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,18,0.00390625,1,0.0649,0.0157,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,19,0.0078125,1,0.0659,0.0182,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,20,0.015625,1,0.0628,0.0262,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,21,0.03125,1,0.0652,0.0441,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,22,0.0625,1,0.0654,0.0845,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,23,0.125,1,0.0675,0.2628,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,24,0.25,1,0.0695,0.6558,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,25,0.5,1,0.0678,1.3414,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,26,1.0,1,0.0677,2.7319,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,27,2.0,1,0.0663,5.7093,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,28,4.0,1,0.0657,12.5983,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,29,8.0,1,0.0701,25.3283,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,30,16.0,1,0.0675,51.8503,0.0,ok,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
+windows,memory,31,32.0,,,,,error: qiskit.transpiler.exceptions.CircuitTooWideForTarget: 'Number of qubits (31) in circuit-46 is greater than maximum (30) in the coupling_map',Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",16,31.9
